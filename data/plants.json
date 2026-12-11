@@ -1,0 +1,30 @@
+{
+  "meta": {
+    "name": "杂交草坪 Hybrid Lawn",
+    "version": "0.1.0",
+    "updated": "2026-12-11",
+    "note": "与 src/data.js 中的 PLANTS / HYBRIDS 保持一致，改数值请两边同步。",
+    "units": {
+      "cost": "阳光",
+      "cd": "秒（卡牌冷却）",
+      "hp": "生命值",
+      "interval": "秒（攻击/产出间隔）",
+      "damage": "单次伤害",
+      "speed": "像素/秒（画布坐标）",
+      "dps": "每秒对植物造成的伤害"
+    }
+  },
+  "base": [
+    { "key": "sunflower", "name": "向日葵", "cost": 50, "cooldown": 5, "hp": 300, "kind": "produce", "interval": 5.5, "produce": 25, "role": "经济" },
+    { "key": "peashooter", "name": "豌豆射手", "cost": 100, "cooldown": 6, "hp": 300, "kind": "shoot", "interval": 1.4, "damage": 25, "dps": 17.9, "role": "基础输出" },
+    { "key": "wallnut", "name": "坚果墙", "cost": 50, "cooldown": 20, "hp": 1200, "kind": "wall", "role": "肉盾" },
+    { "key": "snowpea", "name": "寒冰射手", "cost": 175, "cooldown": 8, "hp": 300, "kind": "shoot", "interval": 1.4, "damage": 25, "dps": 17.9, "effect": "slow", "slow_factor": 0.5, "slow_duration": 3, "role": "控制" },
+    { "key": "cherry", "name": "樱桃炸弹", "cost": 150, "cooldown": 30, "hp": 9999, "kind": "bomb", "fuse": 1.2, "damage": 1800, "radius_cells": 1.7, "role": "清场" }
+  ],
+  "hybrids": [
+    { "key": "icefire", "name": "冰焰豌豆", "from": ["peashooter", "snowpea"], "cost": 225, "hp": 340, "kind": "shoot", "interval": 1.0, "damage": 30, "dps": 30, "effects": ["slow", "burn"], "burn_dps": 8, "burn_duration": 3, "role": "持续输出 + 控制", "design_note": "两株射手的复合体，用射速换单发伤害，靠灼烧叠总伤。" },
+    { "key": "cannon", "name": "炮台坚果", "from": ["wallnut", "peashooter"], "cost": 175, "hp": 1600, "kind": "shoot", "interval": 4, "damage": 140, "splash_radius": 70, "role": "前排重装输出", "design_note": "把肉盾变成炮台，解决『坚果只会挨打』的浪费。" },
+    { "key": "sunlot", "name": "日光花圃", "from": ["sunflower", "wallnut"], "cost": 125, "hp": 800, "kind": "produce", "interval": 5, "produce": 50, "role": "劣境经济", "design_note": "前线产阳光，用血量换取更靠前的安全位置。" },
+    { "key": "frostcore", "name": "寒霜核心", "from": ["cherry", "snowpea"], "cost": 275, "hp": 9999, "kind": "bomb", "fuse": 1.0, "damage": 700, "freeze_all": true, "freeze_duration": 6, "role": "终局保命", "design_note": "全场伤害 + 全体冻结，代价是 275 阳光和 30 秒级别的冷却。" }
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "meta": {
+    "note": "与 src/data.js 中的 ZOMBIES 保持一致。speed 为画布像素/秒，dps 为每秒啃食植物生命值。"
+  },
+  "zombies": [
+    { "key": "normal", "name": "普通僵尸", "hp": 200, "speed": 21, "dps": 26, "threat": "低", "counter": "任意射手；一株豌豆约 11 秒击杀" },
+    { "key": "cone", "name": "路障僵尸", "hp": 420, "speed": 20, "dps": 26, "threat": "中", "counter": "双株射手，或寒冰减速后用时间换输出" },
+    { "key": "bucket", "name": "铁桶僵尸", "hp": 760, "speed": 18, "dps": 30, "threat": "高", "counter": "冰焰豌豆叠灼烧、炮台坚果的范围伤害" },
+    { "key": "runner", "name": "疾行僵尸", "hp": 170, "speed": 34, "dps": 22, "threat": "中（怕慢不怕硬）", "counter": "寒冰 / 冰焰减速后威胁骤降，坚果墙直接拦住" }
+  ]
+}

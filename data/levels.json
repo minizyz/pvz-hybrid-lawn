@@ -1,0 +1,26 @@
+{
+  "meta": {
+    "note": "与 src/data.js 中的 WAVES 保持一致。t 为开局后秒数，list 为这一波要生成的僵尸，按 0.65 秒间隔逐个入场，行随机。",
+    "grid": { "cols": 9, "rows": 5 },
+    "start_sun": 175,
+    "lives": 3,
+    "sky_sun_interval": [7, 9]
+  },
+  "waves": [
+    { "index": 1, "t": 26, "list": ["normal"], "tip": "给玩家一只普通僵尸试手，别急着铺满前线" },
+    { "index": 2, "t": 48, "list": ["normal", "normal"] },
+    { "index": 3, "t": 72, "list": ["normal", "cone"], "tip": "第一次出现路障，需要至少两株射手" },
+    { "index": 4, "t": 92, "list": ["cone", "normal"] },
+    { "index": 5, "t": 120, "list": ["normal", "normal", "cone"], "tip": "三只同时压来，是杂交第一次派上用场的节点" },
+    { "index": 6, "t": 150, "list": ["bucket", "normal"], "tip": "铁桶血量是普通僵尸的 3.8 倍" },
+    { "index": 7, "t": 182, "list": ["cone", "cone", "normal"] },
+    { "index": 8, "t": 216, "list": ["runner", "runner", "bucket"], "tip": "疾行僵尸逼玩家用减速而非堆血量" },
+    { "index": 9, "t": 252, "list": ["bucket", "bucket", "cone", "normal"] },
+    { "index": 10, "t": 292, "list": ["bucket", "bucket", "cone", "cone", "runner", "runner", "normal", "normal"], "final": true, "tip": "最终波：总血量 3100" }
+  ],
+  "balance": {
+    "total_zombies": 30,
+    "total_hp": 11000,
+    "expected_clear_seconds": [300, 330]
+  }
+}
