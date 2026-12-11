@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no">
+<meta name="theme-color" content="#0e1611">
+<title>杂交草坪 Hybrid Lawn · Fan Mod Prototype</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="app">
+  <header id="hud">
+    <div id="sunbox" title="阳光">
+      <span class="sun-dot"></span>
+      <span id="sunval">175</span>
+    </div>
+    <div id="cards"></div>
+    <div id="meta">
+      <div class="stat"><b id="waveval">0/10</b><span>波次</span></div>
+      <div class="stat"><b id="nextval">--</b><span>下一波</span></div>
+      <div class="stat"><b id="livesval">3</b><span>生命</span></div>
+      <button id="codexBtn" type="button">杂交图鉴</button>
+      <button id="againBtn" type="button">重开</button>
+    </div>
+  </header>
+
+  <div id="stage">
+    <canvas id="cv" width="960" height="560"></canvas>
+    <div id="toast" class="hide"></div>
+    <div id="codex" class="hide"></div>
+    <div id="banner" class="hide"></div>
+  </div>
+
+  <footer id="tip">
+    先种下一株植物，再把另一张卡牌点到它身上 —— 命中配方即完成杂交
+  </footer>
+</div>
+<script src="data.js"></script>
+<script src="draw.js"></script>
+<script src="game.js"></script>
+</body>
+</html>
